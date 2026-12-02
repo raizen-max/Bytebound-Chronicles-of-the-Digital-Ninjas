@@ -1,0 +1,16 @@
+#Bytebound save
+#Wed Dec 02 08:55:30 PST 2026
+actors=alex\:1|farseer\:1|lucy\:1|guiliman\:1|venus\:1|
+alarm=true
+done=
+flags=met_granger|check_maven|check_compiler|check_heap|pr_unlocked|pr1|pr2|pr3|s1_exit|s2_door|s2_lucy|s3_dash|s3_guiliman|haversam_done|s4_lucy|s4_diagram|reward\:step\:1\:0|reward\:step\:1\:1|puzzle1_done|luke_talked|s5_aws|s5_lucy|reward\:hint\:4\:0|reward\:step\:4\:0|puzzle4_done|s5_maven|reward\:step\:2\:0|reward\:step\:2\:1|reward\:step\:2\:2|puzzle2_done|phone_ringing|s6_phone|kilver_done|s6_conn|reward\:step\:6\:0|puzzle6_done|s6_lucy|reward\:step\:5\:0|puzzle5_done|s6_slack|delumar_done|s6_line400|farseer_done|s7_gc|s7_venus|venus_done|s7_dto|reward\:step\:7\:0|puzzle7_done|s7_tx|reward\:step\:3\:0|reward\:step\:3\:1|reward\:step\:3\:2|reward\:step\:3\:3|puzzle3_done
+heap=86.0
+hints=1
+mistakes=3
+mode=start
+playSeconds=256.09999999998973
+sanity=73
+scene=9
+techDebt=22
+time=1796172930110
+version=1
