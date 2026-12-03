@@ -176,7 +176,7 @@ The game also creates `saves/` (save files) and a settings file the first time y
   <img src="docs/UML_Class_Diagram.png" alt="Bytebound UML class diagram" width="100%">
 </a>
 
-*Click the image to open it full size, or download the [PDF version](docs/UML_Class_Diagram.pdf) (text stays sharp when you zoom).*
+*Click the image to open it full size[png version](docs/UML_Class_Diagram.png).*
 
 ### Meet the cast
 
