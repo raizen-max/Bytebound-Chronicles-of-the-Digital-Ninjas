@@ -1,16 +1,16 @@
 #Bytebound save
-#Wed Dec 02 08:55:30 PST 2026
-actors=alex\:1|farseer\:1|lucy\:1|guiliman\:1|venus\:1|
+#Tue Dec 08 09:10:07 PST 2026
+actors=alex\:1|lucy\:1|farseer\:0|venus\:0|
 alarm=true
-done=
-flags=met_granger|check_maven|check_compiler|check_heap|pr_unlocked|pr1|pr2|pr3|s1_exit|s2_door|s2_lucy|s3_dash|s3_guiliman|haversam_done|s4_lucy|s4_diagram|reward\:step\:1\:0|reward\:step\:1\:1|puzzle1_done|luke_talked|s5_aws|s5_lucy|reward\:hint\:4\:0|reward\:step\:4\:0|puzzle4_done|s5_maven|reward\:step\:2\:0|reward\:step\:2\:1|reward\:step\:2\:2|puzzle2_done|phone_ringing|s6_phone|kilver_done|s6_conn|reward\:step\:6\:0|puzzle6_done|s6_lucy|reward\:step\:5\:0|puzzle5_done|s6_slack|delumar_done|s6_line400|farseer_done|s7_gc|s7_venus|venus_done|s7_dto|reward\:step\:7\:0|puzzle7_done|s7_tx|reward\:step\:3\:0|reward\:step\:3\:1|reward\:step\:3\:2|reward\:step\:3\:3|puzzle3_done
+done=1\:met_granger|1\:pr_unlocked|1\:s1_exit|1\:check_maven|1\:check_compiler|1\:check_heap|1\:pr1|1\:pr2|1\:pr3|2\:s2_door|2\:s2_lucy|3\:s3_guiliman|4\:s4_lucy|4\:s4_diagram|5\:s5_aws|5\:s5_lucy|5\:s5_maven|6\:s6_phone|6\:s6_lucy|6\:s6_conn|6\:s6_slack|6\:s6_line400|
+flags=met_granger|check_maven|check_compiler|check_heap|pr_unlocked|pr1|pr2|pr3|s1_exit|s2_door|s2_lucy|s3_guiliman|haversam_done|s4_lucy|s4_diagram|reward\:step\:1\:0|reward\:step\:1\:1|puzzle1_done|luke_talked|s5_lucy|reward\:step\:4\:0|puzzle4_done|s5_aws|s5_maven|reward\:step\:2\:0|reward\:step\:2\:1|reward\:step\:2\:2|puzzle2_done|phone_ringing|s6_phone|kilver_done|s6_slack|delumar_done|s6_lucy|reward\:step\:5\:0|puzzle5_done|s6_conn|reward\:step\:6\:0|puzzle6_done|s6_line400
 heap=86.0
-hints=1
-mistakes=3
+hints=0
+mistakes=1
 mode=start
-playSeconds=256.09999999998973
-sanity=73
-scene=9
-techDebt=22
-time=1796172930110
+playSeconds=121.0999999999974
+sanity=87
+scene=7
+techDebt=6
+time=1796692207108
 version=1
